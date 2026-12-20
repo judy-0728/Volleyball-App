@@ -51,3 +51,9 @@ Apply everything to build, document, and present your own AI project.
 8. advantages of my work 
 9. limitations of my work 
 10. future work 
+
+1. We need to accept that the pre-trained model might be trained on something different than what we are expecting
+2. The model generates a response depending on its confidence score
+-With this confidence score we can ask to recheck with the user or produce a result
+3. Once it gets the initial action wrong it starts getting the rest inccorect so it is best to break it into smaller intervels that it checks along the way.
+4. For similar actions buckets (ex. rugby ball vs football) the model might get confused and they are the ones that need classification the most.
